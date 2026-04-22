@@ -1,0 +1,8 @@
+# CODEOWNERS
+# このファイルに書かれたユーザー/チームが、該当パスへの PR の自動レビュアーになります。
+# 詳細: https://docs.github.com/en/repositories/managing-your-repositories-settings-and-security/customizing-your-repository/about-code-owners
+#
+# YOUR_GITHUB_USERNAME は各自の GitHub ユーザー名に置き換えてください。
+# Phase 2 以降で他の担当者が増えたら、ここに追記します。
+
+* @bell-f10works
